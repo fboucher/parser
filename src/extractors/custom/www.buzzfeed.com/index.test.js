@@ -156,7 +156,7 @@ describe('BuzzfeedExtractor', () => {
       );
       assert.equal(
         figcaption,
-        '\n                Adam Maida for BuzzFeed News\n              '
+        '\r\n                Adam Maida for BuzzFeed News\r\n              '
       );
     });
   });

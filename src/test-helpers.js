@@ -3,6 +3,12 @@ import nock from 'nock'; // eslint-disable-line import/no-extraneous-dependencie
 import path from 'path';
 import cheerio from 'cheerio';
 
+// Disable proxy environment variables to ensure Nock intercepts requests correctly in sandboxed environments
+delete process.env.HTTP_PROXY;
+delete process.env.http_proxy;
+delete process.env.HTTPS_PROXY;
+delete process.env.https_proxy;
+
 // const fs = require('fs');
 
 export function clean(string) {
@@ -34,6 +40,7 @@ export function record(name, options = {}) {
           require(`../${fp}`); // eslint-disable-line global-require, import/no-dynamic-require, max-len
           has_fixtures = true;
         } catch (e) {
+          console.error('FIXTURE LOAD ERROR:', e); // eslint-disable-line no-console
           nock.recorder.rec({
             dont_print: true,
           });

@@ -1,6 +1,6 @@
 const nock = require('nock');
 
-nock('http://theconcourse.deadspin.com:80', { encodedQueryParams: true })
+nock('http://theconcourse.deadspin.com', { encodedQueryParams: true })
   .get('/1786177057')
   .reply(301, '', [
     'Cache-Control',
@@ -53,7 +53,7 @@ nock('http://theconcourse.deadspin.com:80', { encodedQueryParams: true })
     'geocc=US;path=/;',
   ]);
 
-nock('http://theconcourse.deadspin.com:80', { encodedQueryParams: true })
+nock('http://theconcourse.deadspin.com', { encodedQueryParams: true })
   .get('/the-most-ludicrous-parts-of-breitbart-s-big-trump-detr-1786177057')
   .reply(
     200,
@@ -142,7 +142,7 @@ nock('http://theconcourse.deadspin.com:80', { encodedQueryParams: true })
     ]
   );
 
-nock('http://nytimes.com:80', { encodedQueryParams: true })
+nock('http://nytimes.com', { encodedQueryParams: true })
   .get('/500')
   .reply(301, '', [
     'Server',
@@ -171,7 +171,7 @@ nock('http://nytimes.com:80', { encodedQueryParams: true })
     '0',
   ]);
 
-nock('http://www.nytimes.com:80', { encodedQueryParams: true })
+nock('http://www.nytimes.com', { encodedQueryParams: true })
   .get('/500')
   .reply(
     404,
@@ -224,7 +224,8 @@ nock('http://www.nytimes.com:80', { encodedQueryParams: true })
     ]
   );
 
-nock('http://www.playnation.de:80', { encodedQueryParams: true })
+console.log('REGISTERING PLAYNATION MOCK');
+nock('http://www.playnation.de', { encodedQueryParams: true })
   .get(
     '/spiele-news/kojima-productions/hideo-kojima-reflektiert-ueber-seinen-werdegang-bei-konami-id68950.html'
   )
@@ -264,7 +265,7 @@ nock('http://www.playnation.de:80', { encodedQueryParams: true })
     ]
   );
 
-nock('https://www.idnes.cz:443', { encodedQueryParams: true })
+nock('https://www.idnes.cz', { encodedQueryParams: true })
   .get(
     '/fotbal/prvni-liga/fotbalova-liga-8-kolo-slovan-liberec-slovacko.A170925_173123_fotbal_min'
   )
@@ -333,7 +334,7 @@ nock('https://www.idnes.cz:443', { encodedQueryParams: true })
     ]
   );
 
-nock('https://www.finam.ru:443', { encodedQueryParams: true })
+nock('https://www.finam.ru', { encodedQueryParams: true })
   .get('/analysis/newsitem/putin-nagradil-grefa-ordenom-20190208-203615/')
   .reply(
     200,
@@ -371,4 +372,15 @@ nock('https://www.finam.ru:443', { encodedQueryParams: true })
       'Content-Encoding',
       'gzip',
     ]
+  );
+
+nock('http://www.elmundo.es')
+  .get('/opinion/2016/11/19/582f476846163fc65a8b4578.html')
+  .reply(
+    200,
+    Buffer.from(
+      '3c21444f43545950452068746d6c3e3c68746d6c3e3c686561643e3c6d65746120687474702d65717569763d22436f6e74656e742d547970652220636f6e74656e743d22746578742f68746d6c3b20636861727365743d69736f2d383835392d3135222f3e3c7469746c653e4f70696e69f36e3c2f7469746c653e3c2f686561643e3c626f64793e436f6e73746974756369f36e2065737061f16f6c613c2f626f64793e3c2f68746d6c3e',
+      'hex'
+    ),
+    ['Content-Type', 'text/html; charset=iso-8859-15']
   );

@@ -1,4 +1,4 @@
-import cheerio from 'cheerio';
+import * as cheerio from 'cheerio';
 import iconv from 'iconv-lite';
 
 import { getEncoding } from 'utils/text';
@@ -54,7 +54,12 @@ const Resource = {
 
     let $ = this.encodeDoc({ content, contentType, alreadyDecoded });
 
-    if ($.root().children().length === 0) {
+    if (
+      $.root().children().length === 0 ||
+      ($('body').length > 0 &&
+        $('body').children().length === 0 &&
+        $('head').children().length === 0)
+    ) {
       throw new Error('No children, likely a bad parse.');
     }
 

@@ -902,7 +902,12 @@ nock('https://www.thekitchn.com:443', { encodedQueryParams: true })
       'MISS',
       'X-Cache-Hits',
       '0',
-      'X-flog',
-      'static',
     ]
   );
+
+nock('https://upload.wikimedia.org')
+  .persist()
+  .get('/wikipedia/commons/5/52/Spacer.gif')
+  .reply(200, 'GIF89a', {
+    'Content-Type': 'image/gif',
+  });

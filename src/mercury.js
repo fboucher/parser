@@ -1,5 +1,5 @@
 import URL from 'url';
-import cheerio from 'cheerio';
+import * as cheerio from 'cheerio';
 import TurndownService from 'turndown';
 
 import Resource from 'resource';

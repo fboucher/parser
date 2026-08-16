@@ -1,12 +1,9 @@
-module.exports = function (config) {
+module.exports = function(config) {
   config.set({
-
     basePath: '',
 
     frameworks: ['jasmine', 'browserify'],
-    files: [
-      { pattern: 'src/**/*.test.js', included: true },
-    ],
+    files: [{ pattern: 'src/**/*.test.js', included: true }],
 
     exclude: [],
 

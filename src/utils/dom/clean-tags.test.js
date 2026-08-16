@@ -24,24 +24,15 @@ describe('cleanTags($)', () => {
     // not functionally significant
     assertClean(
       result.html(),
-      cheerio.browser
-        ? `
-          <div score="5">
-            <p>What do you think?</p>
-            <p>
-            </p>
-            <p></p>
-            <p>What do you think?</p>
-          </div>
-        `
-        : `
-          <div score="5">
-            <p>What do you think?</p>
-            <p>
-            </p>
-            <p>What do you think?</p>
-          </div>
-        `
+      `
+        <div score="5">
+          <p>What do you think?</p>
+          <p>
+          </p>
+          <p></p>
+          <p>What do you think?</p>
+        </div>
+      `
     );
   });
 

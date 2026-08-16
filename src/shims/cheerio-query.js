@@ -117,3 +117,6 @@ $.load = (html, opts = {}, returnHtml = false) => {
 };
 
 export default $;
+
+const { load, browser, html, root, cloneHtml } = $;
+export { load, browser, html, root, cloneHtml };

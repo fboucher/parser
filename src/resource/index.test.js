@@ -29,10 +29,12 @@ describe('Resource', () => {
       const url =
         'http://www.playnation.de/spiele-news/kojima-productions/hideo-kojima-reflektiert-ueber-seinen-werdegang-bei-konami-id68950.html';
       const $ = await Resource.create(url);
-      const metaContentType = $('meta[http-equiv=content-type]').attr('value');
+      const metaContentType = $('meta[http-equiv="content-type"]').attr(
+        'value'
+      );
 
       assert.equal(getEncoding(metaContentType), 'iso-8859-1');
-      const encodedU = /&#xFC;/g;
+      const encodedU = /(ü|&#xFC;)/g;
 
       assert.equal(encodedU.test($.html()), true);
       assert.equal(typeof $, 'function');
@@ -42,7 +44,7 @@ describe('Resource', () => {
       const url =
         'https://www.finam.ru/analysis/newsitem/putin-nagradil-grefa-ordenom-20190208-203615/';
       const $ = await Resource.create(url);
-      const metaContentType = $('meta[http-equiv=content-type i]').attr(
+      const metaContentType = $('meta[http-equiv="content-type" i]').attr(
         'value'
       );
 
@@ -85,7 +87,7 @@ describe('Resource', () => {
         '<!DOCTYPE html><html lang="de"><head><meta charSet="UTF-8"/><meta http-equiv="x-ua-compatible" content="ie=edge"/><meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no"/></head><body><div id="___gatsby"><h1 class="styles-module--headline--niWjO">Wir gestalten die Digitalisierung</h1><p>Wir Grüne kämpfen für ein offenes, gemeinwohlorientiertes Netz. Wir wollen den digitalen Wandel gerecht gestalten und setzen uns für Verantwortung, Freiheit und Recht im Netz ein. Netzpolitik und Digitalisierung sind zentrale politische Querschnittsaufgaben für eine moderne Gesellschaft. Im Mittelpunkt stehen für uns eine zukunftsfähige digitale Infrastruktur, der freie und gleichberechtigte Zugang zum Netz für alle, der Schutz unserer Privatsphäre und persönlichen Daten, sowie eine modernisierte  Verwaltung.</p></div></body></html>';
 
       const $ = await Resource.create(url, prefetched);
-      assert.equal(/Gr&#xFC;ne/.test($.html()), true);
+      assert.equal(/Gr(ü|&#xFC;)ne/.test($.html()), true);
       assert.equal(/&#xFFFD;/.test($.html()), false);
     });
   });

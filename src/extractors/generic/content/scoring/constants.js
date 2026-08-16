@@ -43,6 +43,8 @@ export const UNLIKELY_CANDIDATES_BLACKLIST = [
   'sociable',
   'sponsor',
   'tools',
+  'post-template',
+  'wp-block-post-template',
 ];
 
 // A list of strings that can be considered LIKELY candidates when
@@ -72,6 +74,7 @@ export const UNLIKELY_CANDIDATES_WHITELIST = [
   'page',
   'posts',
   'shadow',
+  'wp-block-post-content',
 ];
 
 // A list of tags which, if found inside, should cause a <div /> to NOT
@@ -147,6 +150,7 @@ export const POSITIVE_SCORE_HINTS = [
   'post',
   'story',
   'text',
+  'wp-block-post-content',
   '[-_]copy', // usatoday
   '\\Bcopy',
 ];
@@ -220,6 +224,7 @@ export const NEGATIVE_SCORE_HINTS = [
   'tags',
   'tools',
   'widget',
+  'post-template',
 ];
 // The above list, joined into a matching regular expression
 export const NEGATIVE_SCORE_RE = new RegExp(
