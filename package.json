@@ -1,8 +1,11 @@
 {
   "name": "@fboucheros/parser",
-  "version": "2.2.3-fork.0",
-  "description": "Postlight Parser transforms web pages into clean text. Publishers and programmers use it to make the web make sense, and readers use it to read any web article comfortably.",
-  "author": "Postlight <mercury@postlight.com>",
+  "version": "3.0.0",
+  "description": "Actively maintained fork of Postlight Parser. Transforms web pages into clean text, extracting content, titles, authors, and more from any URL.",
+  "author": "Frederic Boucher <fboucher@outlook.com> (https://github.com/fboucher)",
+  "contributors": [
+    "Postlight <mercury@postlight.com> (https://github.com/postlight)"
+  ],
   "homepage": "https://github.com/fboucher/parser",
   "license": "MIT",
   "repository": {
@@ -14,10 +17,13 @@
   },
   "keywords": [
     "mercury",
+    "mercury-parser",
     "parser",
     "reader",
     "web",
-    "content"
+    "content",
+    "fork",
+    "maintained"
   ],
   "files": [
     "dist",

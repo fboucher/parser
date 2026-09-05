@@ -1,12 +1,16 @@
-# Contributing to Postlight Parser
+# Contributing to @fboucheros/parser
 
-Thank you for your interest in contributing to Postlight Parser! It's people like you that make this such a useful tool. The below guidelines will help answer any questions you may have about the contribution process. We look forward to receiving contributions from you — our community!
+This is a fork of [Postlight Parser](https://github.com/postlight/parser), maintained independently by
+[@fboucheros](https://github.com/fboucher). Issues and pull requests are welcome here on
+[github.com/fboucher/parser](https://github.com/fboucher/parser).
+
+Thank you for your interest in contributing! It's people like you that make this such a useful tool. The below guidelines will help answer any questions you may have about the contribution process. We look forward to receiving contributions from you — our community!
 
 _Please read our [Code of Conduct](./CODE_OF_CONDUCT.md) before participating._
 
 ## Contents
 
-- [Contributing to Postlight Parser](#contributing-to-postlight-parser)
+- [Contributing to @fboucheros/parser](#contributing-to-fboucherosparser)
   - [Contents](#contents)
   - [Ways to Contribute](#ways-to-contribute)
   - [Reporting a Bug](#reporting-a-bug)
@@ -34,7 +38,7 @@ Here are a few examples of what we consider a contribution:
 
 - Updates to source code, including bug fixes, improvements, or [creating new custom site extractors](./src/extractors/custom/README.md)
 - Answering questions and chatting with the community in the [Gitter](https://gitter.im/postlight/mercury) room
-- Filing, organizing, and commenting on issues in the [issue tracker](https://github.com/postlight/parser/issues)
+- Filing, organizing, and commenting on issues in the [issue tracker](https://github.com/fboucher/parser/issues)
 - Teaching others how to use Postlight Parser
 - Community building and outreach
 
@@ -49,7 +53,7 @@ as it's possible that someone else has already reported the error. This doesn't
 always work, and sometimes it's hard to know what to search for, so consider
 this extra credit. We won't mind if you accidentally file a duplicate report.
 
-Opening an issue is as easy as following [this link](https://github.com/postlight/parser/issues/new)
+Opening an issue is as easy as following [this link](https://github.com/fboucher/parser/issues/new)
 and filling out the template.
 
 ### Security
@@ -64,7 +68,7 @@ release a fix. If you don’t get a report acknowledgement in 48 hours, send an 
 [mercury@postlight.com](mailto:mercury@postlight.com).
 
 A working list of public, known security-related issues can be found in the
-[issue tracker](https://github.com/postlight/parser/issues?q=is%3Aopen+is%3Aissue+label%3Asecurity).
+[issue tracker](https://github.com/fboucher/parser/issues?q=is%3Aopen+is%3Aissue+label%3Asecurity).
 
 ## Requesting a Feature
 
@@ -80,7 +84,7 @@ To build the Postlight Parser locally, execute the following commands:
 
 ```bash
 # Clone this repository from GitHub.
-git clone https://github.com/postlight/parser.git
+git clone https://github.com/fboucher/parser.git
 
 # Navigate into the root of this repository.
 cd parser

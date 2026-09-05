@@ -1,5 +1,16 @@
 # Mercury Parser Changelog
 
+## Fork
+
+This repository is a fork of [postlight/parser](https://github.com/postlight/parser), forked at
+upstream version **2.2.3**. It is maintained independently by [@fboucheros](https://github.com/fboucher)
+and published to npm as `@fboucheros/parser`. The upstream history below is preserved for attribution.
+
+### 3.0.0 (Sep 2026)
+
+- **Fork**: rebrand as `@fboucheros/parser` (independent of upstream).
+- **feat**: toolchain upgrade — Cheerio 1.x, Jest 29, Babel 7.24, Rollup 2.
+
 ### 2.2.3 (Oct 24, 2022)
 
 - [[`635fcf6356`](https://github.com/postlight/parser/commit/635fcf6356)] - **fix**: handle sec & ms timestamps properly (#702) (Austin)

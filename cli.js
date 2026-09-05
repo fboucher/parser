@@ -36,11 +36,11 @@ const {
   if (!urlToParse) {
     console.log(
       '\n\
-postlight-parser\n\n\
-    The Postlight Parser extracts semantic content from any url\n\n\
+fboucher-parser\n\n\
+    The @fboucheros/parser fork of Postlight Parser extracts semantic content from any url\n\n\
 Usage:\n\
 \n\
-    $ postlight-parser url-to-parse [--format=html|text|markdown] [--header.name=value]... [--extend type=selector]... [--extend-list type=selector]... [--add-extractor path_to_extractor.js]... \n\
+    $ fboucher-parser url-to-parse [--format=html|text|markdown] [--header.name=value]... [--extend type=selector]... [--extend-list type=selector]... [--add-extractor path_to_extractor.js]... \n\
 \n\
 '
     );
@@ -88,16 +88,16 @@ Usage:\n\
   } catch (e) {
     if (e.message === 'ETIMEDOUT' && false) {
       console.error(
-        '\nPostlight Parser encountered a timeout trying to load that resource.'
+        '\n@fboucheros/parser encountered a timeout trying to load that resource.'
       );
     } else {
       console.error(
-        '\nPostlight Parser encountered a problem trying to parse that resource.\n'
+        '\n@fboucheros/parser encountered a problem trying to parse that resource.\n'
       );
       console.error(e);
     }
     const reportBug =
-      'If you believe this was an error, please file an issue at:\n\n    https://github.com/postlight/parser/issues/new';
+      'If you believe this was an error, please file an issue at:\n\n    https://github.com/fboucher/parser/issues/new';
     console.error(`\n${reportBug}\n`);
     process.exit(1);
   }

@@ -1,26 +1,19 @@
 # How to cut a new release
 
-1. Create a release branch.
-
-```bash
-git checkout -b release-1.x.x # (where 1.x.x reflects the release)
-```
-
-2. Update package.json with the version number
-3. Build the release
+1. Update `package.json` with the version number.
+2. Build the release
 
 ```bash
 yarn release
 ```
 
-4. Update the changelog
+3. Update the changelog, following the conventions of CHANGELOG.md
+4. Submit a PR
+5. Merge once the PR's tests pass
+6. Publish to npm
 
 ```bash
-# Copy the output of the command below and paste it into CHANGELOG.md
-# following the conventions of that file
-yarn changelog-maker postlight parser
+npm publish --tag latest --access public
 ```
 
-5. Submit a PR
-6. Merge once the PR's tests pass
-7. [Create a release](https://github.com/postlight/parser/releases), linking to this release's entry in the changelog. (See other releases for context.)
+7. [Create a release](https://github.com/fboucher/parser/releases), linking to this release's entry in the changelog.
